@@ -9,7 +9,7 @@ let currentLang = 'en';
 const I18N = {
   en: {
     // Document Meta
-    'doc.title': 'Adam Kumar — Curriculum Vitae',
+    'doc.title': 'Adam Kumar',
     'doc.desc': 'Academic Curriculum Vitae of Adam Kumar, Graduate Student in Information Science and Engineering at Ritsumeikan University (Osaka Ibaraki Campus).',
 
     // Navigation & Header
