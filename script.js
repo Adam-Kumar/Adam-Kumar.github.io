@@ -60,7 +60,6 @@ const I18N = {
     // Awards
     'awards.title': 'Awards & Certifications',
     'awards.subtitle': 'Academic merit grants, foundation scholarships, competition honors, and certifications.',
-    'awards.toeic_date': 'Dec 2026',
     'awards.toeic_title': 'TOEIC Listening & Reading Test — 975 / 990',
     'awards.toeic_org': 'IIBC (Institute for International Business Communication)',
     'awards.toeic_verify': 'Digital Certificate',
@@ -141,10 +140,6 @@ const I18N = {
     'msg.btn_send': 'Send Message',
     'msg.btn_sending': 'Sending...',
 
-    // Footer
-    'footer.rights': '© 2026 Adam Kumar',
-    'footer.loc': 'Ritsumeikan University · Osaka, Japan',
-
     // Toasts & Messages
     'toast.copied': 'Copied to clipboard',
     'toast.copy_item': 'Copied {label} to clipboard',
@@ -209,7 +204,6 @@ const I18N = {
     // Awards
     'awards.title': '受賞・資格・奨学金',
     'awards.subtitle': '学業成績優秀者給付、各種財団奨学金、国際コンペティション受賞歴、および資格・検定。',
-    'awards.toeic_date': '2026年12月',
     'awards.toeic_title': 'TOEIC Listening & Reading Test — 975 / 990点',
     'awards.toeic_org': '一般財団法人 国際ビジネスコミュニケーション協会（IIBC）',
     'awards.toeic_verify': '公式認定証',
@@ -289,10 +283,6 @@ const I18N = {
     'msg.placeholder_message': 'メッセージをご記入ください...',
     'msg.btn_send': 'メッセージを送信する',
     'msg.btn_sending': '送信中...',
-
-    // Footer
-    'footer.rights': '© 2026 アダム・クマール (Adam Kumar)',
-    'footer.loc': '立命館大学 · 日本・大阪',
 
     // Toasts & Messages
     'toast.copied': 'クリップボードにコピーしました',
